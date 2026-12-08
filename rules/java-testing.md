@@ -1,6 +1,6 @@
 ---
 paths:
-  - "src/test/**/*.java"
+  - "**/*.java"
 ---
 
 # Testing
